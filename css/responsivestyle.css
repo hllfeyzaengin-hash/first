@@ -1,0 +1,158 @@
+@media only screen and (max-width:576px){
+  header{
+    width: 100%;
+    padding: 20px 10px;
+  }
+  #header-iletisim{
+    display: none;
+  }
+
+
+
+
+  nav{
+    padding: 10px 10px;
+    position: relative;
+  }
+  #menu-btn{
+    display: block;
+  }
+  #menu {
+    position: absolute;
+    width: 200px;
+    height: 100vh;
+    top: 50px;
+    left: -200px;
+    z-index: 1000;
+    background-color: white;
+  }
+  #menu ul{
+    flex-direction: column;
+  }
+  /* #menu-btn:hover + #menu{
+    transform: translate(200px,0px);
+    transition: all 1s;
+  } */
+/*js işle butona tekrar tıklayınca kaldırılan sınıf stil*/
+
+  /* *************** */
+  .active-menu{
+    transform: translate(200px,0px);
+    transition: all 1s;
+  }
+  /* ***************** */
+
+
+
+
+  main{
+    width: 100%;
+  }
+  #slider{
+    flex-direction: column;
+  }
+  #slider_left{
+    width: 100%;
+    text-align: center;
+    height: auto;
+    padding: 0px 10px 20px 10px ;
+  }
+  #slider_left a{
+    margin-right: auto;
+    margin-left: auto;
+  }
+  #slider_right{
+    width: 100%;
+    height: 250px;
+  }
+/* ----------------- */
+  #uzmanlikalanlari{
+    height: auto;
+    padding: 20px 0px;
+  }
+  .ortalibaslik{
+    margin: 0px;
+    margin-bottom: 10px;
+  }
+  .ortaliparagraf{
+    margin: 0px;
+    font-size: 16px;
+  }
+  /* ------------------ */
+  #doktorlarimiz{
+    margin: 0px;
+  }
+  #cards1,#cards2{
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  #cards1 a{
+    width: 80%;
+    height: auto;
+    min-width: 0;
+  }
+  #cards1 div,#cards2 div{
+    width: 80%;
+    height: auto;
+    min-width: 0px;
+    padding: 10px;
+  }
+  #cards1 img, #cards2 img{
+    height: auto;
+  }
+  #doktorlarimiz>a{
+    width: 100%;
+    padding: 10px 5px;
+    font-size: 20px;
+    height: 50px;
+  }
+  /* ----------------------- */
+  #hakkimizda{
+    width: 100%;
+    margin: 0px;
+    padding: 40px 10px;
+  }
+  /* ------------------------ */
+  #iletisim{
+    padding: 20px;
+  }
+  #iletisim form{
+    width: 100%;
+    margin-top:40px;
+  }
+  input[type="text"],
+  input[type="tel"],
+  textarea{
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+  input[type="reset"],
+  input[type="submit"]{
+    padding: 5px;
+    border-radius: 5px;
+  }
+
+
+
+  footer section{
+    width: 50%;
+    height: auto;
+  }
+  #footer-menu{
+    display: none;
+  }
+  #footer-iletisim{
+    padding-top:0px ;
+  }
+  #footer-ietisim hr{
+    margin-bottom: 10px;
+  }
+  #footer-maps iframe{
+    width: 100%;
+    height: auto;
+  }
+}
